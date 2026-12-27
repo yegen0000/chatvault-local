@@ -2,6 +2,10 @@
 
 > **Export ChatGPT, Claude, Gemini & DeepSeek conversations to Clean Markdown, Obsidian Notes, Structured JSON, and Print-Ready Magazine PDF — strictly inside your local browser memory.**
 
+## 1-Click Official Store Install
+- **Microsoft Edge Official Store (Live across 241 markets)**: https://microsoftedge.microsoft.com/addons/detail/chatvault-local-private/jigpnmbjnobaeifmadihdmgiomcmciih
+- **Chrome / Brave / Firefox Bundle (GitHub Releases)**: https://github.com/yegen0000/chatvault-local/releases/tag/v1.0.0
+
 ## Why ChatVault Local?
 Most "free AI chat exporter" extensions request `<all_urls>` host permissions or silently upload your private prompts and code to remote servers. **ChatVault Local** is built from day one for privacy-conscious developers, researchers, and Obsidian users:
 
@@ -24,12 +28,12 @@ Most "free AI chat exporter" extensions request `<all_urls>` host permissions or
 | **Selective Message Filter (Pick & Choose)** | — | ✅ |
 | **Cryptographic Offline Ed25519 License** | — | ✅ (No monthly SaaS) |
 
-## Download & Support (Get Lifetime Pro License)
+## Get Lifetime Pro License & Support
 - **Global (USD · Gumroad)**: https://1349040029791.gumroad.com/l/chatvault-local-pro
-- **China (CNY · 爱发电 Afdian)**: https://afdian.com/a/localcraft
-- **Firefox Add-ons Store**: https://addons.mozilla.org/en-US/firefox/addon/chatvault-local/
+- **China (CNY · 爱发电 Afdian)**: https://afdian.com/item/faeeb130012b11f28c97525400c8052f
+- **Support Email**: `qq554088685@gmail.com`
 
-## Quick Install (Chrome / Edge / Brave / Firefox)
-1. Download `ChatVault_Local_Pro_v1.0.0_Bundle.zip` from **Releases** on the right sidebar.
-2. Unzip and open `edge://extensions` or `chrome://extensions`, turn on **Developer mode**, click **Load unpacked**, and select `chrome_edge_extension`.
+## Quick Install (Chrome / Brave / Unpacked)
+1. Edge users: install in 1 click directly from the [Microsoft Edge Official Store](https://microsoftedge.microsoft.com/addons/detail/chatvault-local-private/jigpnmbjnobaeifmadihdmgiomcmciih).
+2. Chrome / Brave users: download `ChatVault_Local_Pro_v1.0.0_Bundle.zip` from **Releases**, unzip, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked**, and select `chrome_edge_extension`.
 3. Open any ChatGPT / Claude / Gemini / DeepSeek tab and click the **ChatVault Local** icon!
