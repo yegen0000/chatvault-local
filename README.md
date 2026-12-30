@@ -4,7 +4,10 @@
 
 ## 1-Click Official Store Install
 - **Microsoft Edge Official Store (Live across 241 markets)**: https://microsoftedge.microsoft.com/addons/detail/chatvault-local-private/jigpnmbjnobaeifmadihdmgiomcmciih
-- **Chrome / Brave / Firefox Bundle (GitHub Releases)**: https://github.com/yegen0000/chatvault-local/releases/tag/v1.0.0
+- **Firefox Add-ons Official Store**: https://addons.mozilla.org/en-US/firefox/addon/chatvault-local/
+- **Free Web Tool**: https://yegen0000.github.io/obsidian-formatter.html
+- **Lifetime Pro ($12)**: https://1349040029791.gumroad.com/l/chatvault-local-pro | **[Save 69%: All 4 LocalCraft Offline Tools ($19 Bundle)](https://1349040029791.gumroad.com/l/localcraft-all-access-bundle)**
+- **Chrome / Brave Unpacked Bundle (GitHub Releases)**: https://github.com/yegen0000/chatvault-local/releases/tag/v1.0.0
 
 ## Why ChatVault Local?
 Most "free AI chat exporter" extensions request `<all_urls>` host permissions or silently upload your private prompts and code to remote servers. **ChatVault Local** is built from day one for privacy-conscious developers, researchers, and Obsidian users:
